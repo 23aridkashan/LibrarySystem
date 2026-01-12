@@ -1,0 +1,76 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.librarysystem"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <application
+11-->D:\kashan\app\src\main\AndroidManifest.xml:5:5-23:19
+12        android:allowBackup="true"
+12-->D:\kashan\app\src\main\AndroidManifest.xml:6:9-35
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.7.0] C:\Users\computer genius\.gradle\caches\transforms-3\9b56d01e92a7d8476215da2fad6676ec\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+14        android:debuggable="true"
+15        android:extractNativeLibs="true"
+16        android:icon="@drawable/ic_launcher"
+16-->D:\kashan\app\src\main\AndroidManifest.xml:7:9-45
+17        android:label="@string/app_name"
+17-->D:\kashan\app\src\main\AndroidManifest.xml:8:9-41
+18        android:roundIcon="@drawable/ic_launcher_round"
+18-->D:\kashan\app\src\main\AndroidManifest.xml:9:9-56
+19        android:supportsRtl="true"
+19-->D:\kashan\app\src\main\AndroidManifest.xml:10:9-35
+20        android:theme="@style/Theme.LibrarySystem" >
+20-->D:\kashan\app\src\main\AndroidManifest.xml:11:9-51
+21        <activity
+21-->D:\kashan\app\src\main\AndroidManifest.xml:12:9-20:20
+22            android:name="com.example.librarysystem.MainActivity"
+22-->D:\kashan\app\src\main\AndroidManifest.xml:13:13-41
+23            android:exported="true" >
+23-->D:\kashan\app\src\main\AndroidManifest.xml:14:13-36
+24            <intent-filter>
+24-->D:\kashan\app\src\main\AndroidManifest.xml:15:13-19:29
+25                <action android:name="android.intent.action.MAIN" />
+25-->D:\kashan\app\src\main\AndroidManifest.xml:16:17-69
+25-->D:\kashan\app\src\main\AndroidManifest.xml:16:25-66
+26
+27                <category android:name="android.intent.category.LAUNCHER" />
+27-->D:\kashan\app\src\main\AndroidManifest.xml:18:17-77
+27-->D:\kashan\app\src\main\AndroidManifest.xml:18:27-74
+28            </intent-filter>
+29        </activity>
+30        <activity android:name="com.example.librarysystem.AddBookActivity" />
+30-->D:\kashan\app\src\main\AndroidManifest.xml:21:9-53
+30-->D:\kashan\app\src\main\AndroidManifest.xml:21:19-50
+31        <activity android:name="com.example.librarysystem.ViewBooksActivity" />
+31-->D:\kashan\app\src\main\AndroidManifest.xml:22:9-55
+31-->D:\kashan\app\src\main\AndroidManifest.xml:22:19-52
+32
+33        <provider
+33-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+34            android:name="androidx.startup.InitializationProvider"
+34-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:27:13-67
+35            android:authorities="com.example.librarysystem.androidx-startup"
+35-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:28:13-68
+36            android:exported="false" >
+36-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:29:13-37
+37            <meta-data
+37-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+38                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+38-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:32:17-75
+39                android:value="androidx.startup" />
+39-->[androidx.emoji2:emoji2:1.0.0] C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:33:17-49
+40            <meta-data
+40-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\computer genius\.gradle\caches\transforms-3\3bc71f067c2111a5776e5c322bc29b3e\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:31:13-33:52
+41                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+41-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\computer genius\.gradle\caches\transforms-3\3bc71f067c2111a5776e5c322bc29b3e\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:32:17-78
+42                android:value="androidx.startup" />
+42-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\computer genius\.gradle\caches\transforms-3\3bc71f067c2111a5776e5c322bc29b3e\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:33:17-49
+43        </provider>
+44    </application>
+45
+46</manifest>

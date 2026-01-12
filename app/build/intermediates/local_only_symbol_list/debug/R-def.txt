@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher
+drawable ic_launcher_round
+id add_book_button
+id author_input
+id book_author_txt
+id book_id_txt
+id book_pages_txt
+id book_title_txt
+id no_data
+id pages_input
+id recyclerView
+id save_button
+id title_input
+id view_library_button
+layout activity_add_book
+layout activity_main
+layout activity_view_books
+layout row_layout
+string add_book
+string app_name
+string book_author
+string book_pages
+string book_title
+string save
+string view_library
+style Theme.LibrarySystem

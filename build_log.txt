@@ -1,0 +1,1554 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata FAILED
+.\gradlew.bat : 
+At line:1 char:50
++ ... 
+dk-17.0.17+10'; 
+.\gradlew.bat 
+assembleDebug 
+--stacktrace 2>&1 | 
+Out-F ...
++                    
+ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (:String   
+ ) [], RemoteExce    
+ption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+FAILURE: Build 
+failed with an 
+exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:checkDebug
+AarMetadata'.
+> Configuration `:app
+:debugRuntimeClasspat
+h` contains AndroidX 
+dependencies, but 
+the `android.useAndro
+idX` property is not 
+enabled, which may 
+cause runtime issues.
+  Set `android.useAnd
+roidX=true` in the 
+`gradle.properties` 
+file and retry.
+  The following 
+AndroidX 
+dependencies are 
+detected:
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.annotation:annotat
+ion:1.3.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.core:core:1.7.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.annotation:annotat
+ion-experimental:1.1.
+0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.lifecycle:lifecycl
+e-runtime:2.4.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6 -> androidx.loa
+der:loader:1.0.0 -> a
+ndroidx.lifecycle:lif
+ecycle-livedata:2.0.0
+ -> androidx.arch.cor
+e:core-runtime:2.1.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.saved
+state:savedstate:1.1.
+0 -> androidx.arch.co
+re:core-common:2.1.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.saved
+state:savedstate:1.1.
+0 -> androidx.lifecyc
+le:lifecycle-common:2
+.4.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.core:core:1.7.0 
+-> androidx.versioned
+parcelable:versionedp
+arcelable:1.1.1
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.colle
+ction:collection:1.1.
+0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.core:core:1.7.0 
+-> androidx.concurren
+t:concurrent-futures:
+1.0.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.curso
+radapter:cursoradapte
+r:1.0.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.activ
+ity:activity:1.2.4
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.lifec
+ycle:lifecycle-viewmo
+del:2.3.1
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.saved
+state:savedstate:1.1.
+0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6 -> androidx.lif
+ecycle:lifecycle-view
+model-savedstate:2.3.
+1
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6 -> androidx.lif
+ecycle:lifecycle-live
+data-core:2.3.1
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.activ
+ity:activity:1.2.4 
+-> androidx.tracing:t
+racing:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6 -> androidx.vie
+wpager:viewpager:1.0.
+0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.drawerlayout:drawe
+rlayout:1.1.1 -> andr
+oidx.customview:custo
+mview:1.1.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6 -> androidx.loa
+der:loader:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.fragment:fragment:
+1.3.6 -> androidx.loa
+der:loader:1.0.0 -> a
+ndroidx.lifecycle:lif
+ecycle-livedata:2.0.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.appco
+mpat:appcompat-resour
+ces:1.4.1
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.vectordrawable:vec
+tordrawable:1.1.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.appco
+mpat:appcompat-resour
+ces:1.4.1 -> androidx
+.vectordrawable:vecto
+rdrawable-animated:1.
+1.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.appco
+mpat:appcompat-resour
+ces:1.4.1 -> androidx
+.vectordrawable:vecto
+rdrawable-animated:1.
+1.0 -> androidx.inter
+polator:interpolator:
+1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.drawerlayout:drawe
+rlayout:1.1.1
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.emoji
+2:emoji2:1.0.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.emoji
+2:emoji2:1.0.0 -> and
+roidx.lifecycle:lifec
+ycle-process:2.4.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.emoji
+2:emoji2:1.0.0 -> and
+roidx.startup:startup
+-runtime:1.0.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.emoji
+2:emoji2-views-helper
+:1.0.0
+  :app:debugRuntimeCl
+asspath -> androidx.a
+ppcompat:appcompat:1.
+4.1 -> androidx.resou
+rceinspection:resourc
+einspection-annotatio
+n:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.cardview:cardview:
+1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.coordinatorlayout:
+coordinatorlayout:1.1
+.0
+  :app:debugRuntimeCl
+asspath -> androidx.c
+onstraintlayout:const
+raintlayout:2.1.3
+  :app:debugRuntimeCl
+asspath -> androidx.c
+onstraintlayout:const
+raintlayout:2.1.3 -> 
+androidx.constraintla
+yout:constraintlayout
+-core:1.0.3
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.dynamicanimation:d
+ynamicanimation:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.dynamicanimation:d
+ynamicanimation:1.0.0
+ -> androidx.legacy:l
+egacy-support-core-ut
+ils:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.dynamicanimation:d
+ynamicanimation:1.0.0
+ -> androidx.legacy:l
+egacy-support-core-ut
+ils:1.0.0 -> androidx
+.documentfile:documen
+tfile:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.dynamicanimation:d
+ynamicanimation:1.0.0
+ -> androidx.legacy:l
+egacy-support-core-ut
+ils:1.0.0 -> androidx
+.localbroadcastmanage
+r:localbroadcastmanag
+er:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.dynamicanimation:d
+ynamicanimation:1.0.0
+ -> androidx.legacy:l
+egacy-support-core-ut
+ils:1.0.0 -> androidx
+.print:print:1.0.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.recyclerview:recyc
+lerview:1.1.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.transition:transit
+ion:1.2.0
+  :app:debugRuntimeCl
+asspath -> com.google
+.android.material:mat
+erial:1.5.0 -> androi
+dx.viewpager2:viewpag
+er2:1.0.0
+
+* Try:
+> Run with --info or 
+--debug option to 
+get more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at ht
+tps://help.gradle.org
+.
+
+* Exception is:
+org.gradle.api.tasks.
+TaskExecutionExceptio
+n: Execution failed 
+for task ':app:checkD
+ebugAarMetadata'.
+	at org.gradle.api.in
+ternal.tasks.executio
+n.CatchExceptionTaskE
+xecuter.execute(Catch
+ExceptionTaskExecuter
+.java:38)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter$1.executeTask(Ev
+entFiringTaskExecuter
+.java:77)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter$1.call(EventFiri
+ngTaskExecuter.java:5
+5)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter$1.call(EventFiri
+ngTaskExecuter.java:5
+2)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:204)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:199)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:66)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:59)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:1
+57)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:5
+9)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+call(DefaultBuildOper
+ationRunner.java:53)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationExecuto
+r.call(DefaultBuildOp
+erationExecutor.java:
+73)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter.execute(EventFir
+ingTaskExecuter.java:
+52)
+	at org.gradle.execut
+ion.plan.LocalTaskNod
+eExecutor.execute(Loc
+alTaskNodeExecutor.ja
+va:42)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$In
+vokeNodeExecutorsActi
+on.execute(DefaultTas
+kExecutionGraph.java:
+337)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$In
+vokeNodeExecutorsActi
+on.execute(DefaultTas
+kExecutionGraph.java:
+324)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$Bu
+ildOperationAwareExec
+utionAction.execute(D
+efaultTaskExecutionGr
+aph.java:317)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$Bu
+ildOperationAwareExec
+utionAction.execute(D
+efaultTaskExecutionGr
+aph.java:303)
+	at org.gradle.execut
+ion.plan.DefaultPlanE
+xecutor$ExecutorWorke
+r.execute(DefaultPlan
+Executor.java:463)
+	at org.gradle.execut
+ion.plan.DefaultPlanE
+xecutor$ExecutorWorke
+r.run(DefaultPlanExec
+utor.java:380)
+	at org.gradle.intern
+al.concurrent.Executo
+rPolicy$CatchAndRecor
+dFailures.onExecute(E
+xecutorPolicy.java:64
+)
+	at org.gradle.intern
+al.concurrent.Abstrac
+tManagedExecutor$1.ru
+n(AbstractManagedExec
+utor.java:47)
+Caused by: com.androi
+d.builder.errors.Eval
+IssueException: 
+Configuration `:app:d
+ebugRuntimeClasspath`
+ contains AndroidX 
+dependencies, but 
+the `android.useAndro
+idX` property is not 
+enabled, which may 
+cause runtime issues.
+Set `android.useAndro
+idX=true` in the 
+`gradle.properties` 
+file and retry.
+The following 
+AndroidX 
+dependencies are 
+detected:
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.annotation:annotatio
+n:1.3.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.core:core:1.7.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.annotation:annotatio
+n-experimental:1.1.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.lifecycle:lifecycle-
+runtime:2.4.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6 -> androidx.loade
+r:loader:1.0.0 -> and
+roidx.lifecycle:lifec
+ycle-livedata:2.0.0 
+-> androidx.arch.core
+:core-runtime:2.1.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.savedst
+ate:savedstate:1.1.0 
+-> androidx.arch.core
+:core-common:2.1.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.savedst
+ate:savedstate:1.1.0 
+-> androidx.lifecycle
+:lifecycle-common:2.4
+.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.core:core:1.7.0 -> a
+ndroidx.versionedparc
+elable:versionedparce
+lable:1.1.1
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.collect
+ion:collection:1.1.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.core:core:1.7.0 -> a
+ndroidx.concurrent:co
+ncurrent-futures:1.0.
+0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.cursora
+dapter:cursoradapter:
+1.0.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.activit
+y:activity:1.2.4
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.lifecyc
+le:lifecycle-viewmode
+l:2.3.1
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.savedst
+ate:savedstate:1.1.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6 -> androidx.lifec
+ycle:lifecycle-viewmo
+del-savedstate:2.3.1
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6 -> androidx.lifec
+ycle:lifecycle-liveda
+ta-core:2.3.1
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.activit
+y:activity:1.2.4 -> a
+ndroidx.tracing:traci
+ng:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6 -> androidx.viewp
+ager:viewpager:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.drawerlayout:drawerl
+ayout:1.1.1 -> androi
+dx.customview:customv
+iew:1.1.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6 -> androidx.loade
+r:loader:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.fragment:fragment:1.
+3.6 -> androidx.loade
+r:loader:1.0.0 -> and
+roidx.lifecycle:lifec
+ycle-livedata:2.0.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.appcomp
+at:appcompat-resource
+s:1.4.1
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.vectordrawable:vecto
+rdrawable:1.1.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.appcomp
+at:appcompat-resource
+s:1.4.1 -> androidx.v
+ectordrawable:vectord
+rawable-animated:1.1.
+0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.appcomp
+at:appcompat-resource
+s:1.4.1 -> androidx.v
+ectordrawable:vectord
+rawable-animated:1.1.
+0 -> androidx.interpo
+lator:interpolator:1.
+0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.drawerlayout:drawerl
+ayout:1.1.1
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.emoji2:
+emoji2:1.0.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.emoji2:
+emoji2:1.0.0 -> andro
+idx.lifecycle:lifecyc
+le-process:2.4.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.emoji2:
+emoji2:1.0.0 -> andro
+idx.startup:startup-r
+untime:1.0.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.emoji2:
+emoji2-views-helper:1
+.0.0
+:app:debugRuntimeClas
+spath -> androidx.app
+compat:appcompat:1.4.
+1 -> androidx.resourc
+einspection:resourcei
+nspection-annotation:
+1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.cardview:cardview:1.
+0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.coordinatorlayout:co
+ordinatorlayout:1.1.0
+:app:debugRuntimeClas
+spath -> androidx.con
+straintlayout:constra
+intlayout:2.1.3
+:app:debugRuntimeClas
+spath -> androidx.con
+straintlayout:constra
+intlayout:2.1.3 -> an
+droidx.constraintlayo
+ut:constraintlayout-c
+ore:1.0.3
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.dynamicanimation:dyn
+amicanimation:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.dynamicanimation:dyn
+amicanimation:1.0.0 
+-> androidx.legacy:le
+gacy-support-core-uti
+ls:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.dynamicanimation:dyn
+amicanimation:1.0.0 
+-> androidx.legacy:le
+gacy-support-core-uti
+ls:1.0.0 -> androidx.
+documentfile:document
+file:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.dynamicanimation:dyn
+amicanimation:1.0.0 
+-> androidx.legacy:le
+gacy-support-core-uti
+ls:1.0.0 -> androidx.
+localbroadcastmanager
+:localbroadcastmanage
+r:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.dynamicanimation:dyn
+amicanimation:1.0.0 
+-> androidx.legacy:le
+gacy-support-core-uti
+ls:1.0.0 -> androidx.
+print:print:1.0.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.recyclerview:recycle
+rview:1.1.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.transition:transitio
+n:1.2.0
+:app:debugRuntimeClas
+spath -> com.google.a
+ndroid.material:mater
+ial:1.5.0 -> androidx
+.viewpager2:viewpager
+2:1.0.0
+	at com.android.build
+er.errors.IssueReport
+er.reportError(IssueR
+eporter.kt:114)
+	at com.android.build
+er.errors.IssueReport
+er.reportError$defaul
+t(IssueReporter.kt:11
+0)
+	at com.android.build
+.gradle.internal.depe
+ndency.AndroidXDepend
+encyCheck$AndroidXDis
+abledJetifierDisabled
+.execute(AndroidXDepe
+ndencyCheck.kt:77)
+	at com.android.build
+.gradle.internal.depe
+ndency.AndroidXDepend
+encyCheck$AndroidXDis
+abledJetifierDisabled
+.execute(AndroidXDepe
+ndencyCheck.kt:42)
+	at org.gradle.config
+uration.internal.Defa
+ultUserCodeApplicatio
+nContext$CurrentAppli
+cation$1.execute(Defa
+ultUserCodeApplicatio
+nContext.java:123)
+	at org.gradle.intern
+al.event.BroadcastDis
+patch$ActionInvocatio
+nHandler.dispatch(Bro
+adcastDispatch.java:9
+7)
+	at org.gradle.intern
+al.event.BroadcastDis
+patch$ActionInvocatio
+nHandler.dispatch(Bro
+adcastDispatch.java:8
+5)
+	at org.gradle.intern
+al.event.AbstractBroa
+dcastDispatch.dispatc
+h(AbstractBroadcastDi
+spatch.java:43)
+	at org.gradle.intern
+al.event.BroadcastDis
+patch$SingletonDispat
+ch.dispatch(Broadcast
+Dispatch.java:257)
+	at org.gradle.intern
+al.event.BroadcastDis
+patch$SingletonDispat
+ch.dispatch(Broadcast
+Dispatch.java:164)
+	at org.gradle.intern
+al.event.AbstractBroa
+dcastDispatch.dispatc
+h(AbstractBroadcastDi
+spatch.java:83)
+	at org.gradle.intern
+al.event.AbstractBroa
+dcastDispatch.dispatc
+h(AbstractBroadcastDi
+spatch.java:69)
+	at org.gradle.intern
+al.event.BroadcastDis
+patch$CompositeDispat
+ch.dispatch(Broadcast
+Dispatch.java:363)
+	at org.gradle.intern
+al.event.BroadcastDis
+patch$CompositeDispat
+ch.dispatch(Broadcast
+Dispatch.java:261)
+	at org.gradle.intern
+al.event.ListenerBroa
+dcast.dispatch(Listen
+erBroadcast.java:148)
+	at org.gradle.intern
+al.event.ListenerBroa
+dcast.dispatch(Listen
+erBroadcast.java:37)
+	at org.gradle.intern
+al.dispatch.ProxyDisp
+atchAdapter$Dispatchi
+ngInvocationHandler.i
+nvoke(ProxyDispatchAd
+apter.java:94)
+	at jdk.proxy1/jdk.pr
+oxy1.$Proxy59.afterRe
+solve(Unknown Source)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration$1.call(Def
+aultConfiguration.jav
+a:741)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration$1.call(Def
+aultConfiguration.jav
+a:719)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:204)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:199)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:66)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:59)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:1
+57)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:5
+9)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+call(DefaultBuildOper
+ationRunner.java:53)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationExecuto
+r.call(DefaultBuildOp
+erationExecutor.java:
+73)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration.resolveGra
+phIfRequired(DefaultC
+onfiguration.java:719
+)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration.lambda$res
+olveExclusively$4(Def
+aultConfiguration.jav
+a:699)
+	at org.gradle.api.in
+ternal.project.Defaul
+tProjectStateRegistry
+$CalculatedModelValue
+Impl.update(DefaultPr
+ojectStateRegistry.ja
+va:493)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration.resolveExc
+lusively(DefaultConfi
+guration.java:696)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration.resolveToS
+tateOrLater(DefaultCo
+nfiguration.java:692)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration.access$180
+0(DefaultConfiguratio
+n.java:176)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration$VisitedArt
+ifactsSetProvider.get
+Value(DefaultConfigur
+ation.java:1714)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration$VisitedArt
+ifactsSetProvider.get
+Value(DefaultConfigur
+ation.java:1703)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration$SelectedAr
+tifactsProvider.getVa
+lue(DefaultConfigurat
+ion.java:1750)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.DefaultCon
+figuration$SelectedAr
+tifactsProvider.getVa
+lue(DefaultConfigurat
+ion.java:1719)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.Resolution
+BackedFileCollection.
+getSelectedArtifacts(
+ResolutionBackedFileC
+ollection.java:85)
+	at org.gradle.api.in
+ternal.artifacts.conf
+igurations.Resolution
+BackedFileCollection.
+visitContents(Resolut
+ionBackedFileCollecti
+on.java:72)
+	at org.gradle.api.in
+ternal.file.AbstractF
+ileCollection.visitSt
+ructure(AbstractFileC
+ollection.java:366)
+	at org.gradle.api.in
+ternal.file.Composite
+FileCollection.lambda
+$visitContents$0(Comp
+ositeFileCollection.j
+ava:133)
+	at org.gradle.api.in
+ternal.file.collectio
+ns.UnpackingVisitor.a
+dd(UnpackingVisitor.j
+ava:67)
+	at org.gradle.api.in
+ternal.file.collectio
+ns.UnpackingVisitor.a
+dd(UnpackingVisitor.j
+ava:92)
+	at org.gradle.api.in
+ternal.file.DefaultFi
+leCollectionFactory$R
+esolvingFileCollectio
+n.visitChildren(Defau
+ltFileCollectionFacto
+ry.java:285)
+	at org.gradle.api.in
+ternal.file.Composite
+FileCollection.visitC
+ontents(CompositeFile
+Collection.java:133)
+	at org.gradle.api.in
+ternal.file.AbstractF
+ileCollection.visitSt
+ructure(AbstractFileC
+ollection.java:366)
+	at org.gradle.api.in
+ternal.file.Composite
+FileCollection.lambda
+$visitContents$0(Comp
+ositeFileCollection.j
+ava:133)
+	at org.gradle.api.in
+ternal.tasks.Property
+FileCollection.visitC
+hildren(PropertyFileC
+ollection.java:48)
+	at org.gradle.api.in
+ternal.file.Composite
+FileCollection.visitC
+ontents(CompositeFile
+Collection.java:133)
+	at org.gradle.api.in
+ternal.file.AbstractF
+ileCollection.visitSt
+ructure(AbstractFileC
+ollection.java:366)
+	at org.gradle.intern
+al.fingerprint.impl.D
+efaultFileCollectionS
+napshotter.snapshot(D
+efaultFileCollectionS
+napshotter.java:47)
+	at org.gradle.intern
+al.execution.impl.Def
+aultInputFingerprinte
+r$InputCollectingVisi
+tor.visitInputFilePro
+perty(DefaultInputFin
+gerprinter.java:133)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.TaskExecution.visit
+RegularInputs(TaskExe
+cution.java:328)
+	at org.gradle.intern
+al.execution.impl.Def
+aultInputFingerprinte
+r.fingerprintInputPro
+perties(DefaultInputF
+ingerprinter.java:63)
+	at org.gradle.intern
+al.execution.steps.Ca
+ptureStateBeforeExecu
+tionStep.captureExecu
+tionStateWithOutputs(
+CaptureStateBeforeExe
+cutionStep.java:123)
+	at org.gradle.intern
+al.execution.steps.Ca
+ptureStateBeforeExecu
+tionStep.lambda$captu
+reExecutionState$1(Ca
+ptureStateBeforeExecu
+tionStep.java:82)
+	at org.gradle.intern
+al.execution.steps.Bu
+ildOperationStep$1.ca
+ll(BuildOperationStep
+.java:37)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:204)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:199)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:66)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:59)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:1
+57)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:5
+9)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+call(DefaultBuildOper
+ationRunner.java:53)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationExecuto
+r.call(DefaultBuildOp
+erationExecutor.java:
+73)
+	at org.gradle.intern
+al.execution.steps.Bu
+ildOperationStep.oper
+ation(BuildOperationS
+tep.java:34)
+	at org.gradle.intern
+al.execution.steps.Ca
+ptureStateBeforeExecu
+tionStep.captureExecu
+tionState(CaptureStat
+eBeforeExecutionStep.
+java:76)
+	at org.gradle.intern
+al.execution.steps.Ca
+ptureStateBeforeExecu
+tionStep.lambda$execu
+te$0(CaptureStateBefo
+reExecutionStep.java:
+70)
+	at org.gradle.intern
+al.execution.steps.Ca
+ptureStateBeforeExecu
+tionStep.execute(Capt
+ureStateBeforeExecuti
+onStep.java:70)
+	at org.gradle.intern
+al.execution.steps.Ca
+ptureStateBeforeExecu
+tionStep.execute(Capt
+ureStateBeforeExecuti
+onStep.java:45)
+	at org.gradle.intern
+al.execution.steps.Sk
+ipEmptyWorkStep.execu
+teWithNonEmptySources
+(SkipEmptyWorkStep.ja
+va:177)
+	at org.gradle.intern
+al.execution.steps.Sk
+ipEmptyWorkStep.execu
+te(SkipEmptyWorkStep.
+java:81)
+	at org.gradle.intern
+al.execution.steps.Sk
+ipEmptyWorkStep.execu
+te(SkipEmptyWorkStep.
+java:53)
+	at org.gradle.intern
+al.execution.steps.Re
+moveUntrackedExecutio
+nStateStep.execute(Re
+moveUntrackedExecutio
+nStateStep.java:32)
+	at org.gradle.intern
+al.execution.steps.Re
+moveUntrackedExecutio
+nStateStep.execute(Re
+moveUntrackedExecutio
+nStateStep.java:21)
+	at org.gradle.intern
+al.execution.steps.le
+gacy.MarkSnapshotting
+InputsStartedStep.exe
+cute(MarkSnapshotting
+InputsStartedStep.jav
+a:38)
+	at org.gradle.intern
+al.execution.steps.Lo
+adPreviousExecutionSt
+ateStep.execute(LoadP
+reviousExecutionState
+Step.java:36)
+	at org.gradle.intern
+al.execution.steps.Lo
+adPreviousExecutionSt
+ateStep.execute(LoadP
+reviousExecutionState
+Step.java:23)
+	at org.gradle.intern
+al.execution.steps.Cl
+eanupStaleOutputsStep
+.execute(CleanupStale
+OutputsStep.java:75)
+	at org.gradle.intern
+al.execution.steps.Cl
+eanupStaleOutputsStep
+.execute(CleanupStale
+OutputsStep.java:41)
+	at org.gradle.intern
+al.execution.steps.As
+signWorkspaceStep.lam
+bda$execute$0(AssignW
+orkspaceStep.java:32)
+2 actionable tasks: 1 executed, 1 up-to-date
+	at org.gradle.api.in
+ternal.tasks.executio
+n.TaskExecution$4.wit
+hWorkspace(TaskExecut
+ion.java:293)
+	at org.gradle.intern
+al.execution.steps.As
+signWorkspaceStep.exe
+cute(AssignWorkspaceS
+tep.java:30)
+	at org.gradle.intern
+al.execution.steps.As
+signWorkspaceStep.exe
+cute(AssignWorkspaceS
+tep.java:21)
+	at org.gradle.intern
+al.execution.steps.Id
+entityCacheStep.execu
+te(IdentityCacheStep.
+java:37)
+	at org.gradle.intern
+al.execution.steps.Id
+entityCacheStep.execu
+te(IdentityCacheStep.
+java:27)
+	at org.gradle.intern
+al.execution.steps.Id
+entifyStep.execute(Id
+entifyStep.java:47)
+	at org.gradle.intern
+al.execution.steps.Id
+entifyStep.execute(Id
+entifyStep.java:34)
+	at org.gradle.intern
+al.execution.impl.Def
+aultExecutionEngine$1
+.execute(DefaultExecu
+tionEngine.java:64)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.ExecuteActionsTaskE
+xecuter.executeIfVali
+d(ExecuteActionsTaskE
+xecuter.java:146)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.ExecuteActionsTaskE
+xecuter.execute(Execu
+teActionsTaskExecuter
+.java:135)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.FinalizePropertiesT
+askExecuter.execute(F
+inalizePropertiesTask
+Executer.java:46)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.ResolveTaskExecutio
+nModeExecuter.execute
+(ResolveTaskExecution
+ModeExecuter.java:51)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.SkipTaskWithNoActio
+nsExecuter.execute(Sk
+ipTaskWithNoActionsEx
+ecuter.java:57)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.SkipOnlyIfTaskExecu
+ter.execute(SkipOnlyI
+fTaskExecuter.java:74
+)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.CatchExceptionTaskE
+xecuter.execute(Catch
+ExceptionTaskExecuter
+.java:36)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter$1.executeTask(Ev
+entFiringTaskExecuter
+.java:77)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter$1.call(EventFiri
+ngTaskExecuter.java:5
+5)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter$1.call(EventFiri
+ngTaskExecuter.java:5
+2)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:204)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+CallableBuildOperatio
+nWorker.execute(Defau
+ltBuildOperationRunne
+r.java:199)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:66)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner$
+2.execute(DefaultBuil
+dOperationRunner.java
+:59)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:1
+57)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+execute(DefaultBuildO
+perationRunner.java:5
+9)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationRunner.
+call(DefaultBuildOper
+ationRunner.java:53)
+	at org.gradle.intern
+al.operations.Default
+BuildOperationExecuto
+r.call(DefaultBuildOp
+erationExecutor.java:
+73)
+	at org.gradle.api.in
+ternal.tasks.executio
+n.EventFiringTaskExec
+uter.execute(EventFir
+ingTaskExecuter.java:
+52)
+	at org.gradle.execut
+ion.plan.LocalTaskNod
+eExecutor.execute(Loc
+alTaskNodeExecutor.ja
+va:42)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$In
+vokeNodeExecutorsActi
+on.execute(DefaultTas
+kExecutionGraph.java:
+337)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$In
+vokeNodeExecutorsActi
+on.execute(DefaultTas
+kExecutionGraph.java:
+324)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$Bu
+ildOperationAwareExec
+utionAction.execute(D
+efaultTaskExecutionGr
+aph.java:317)
+	at org.gradle.execut
+ion.taskgraph.Default
+TaskExecutionGraph$Bu
+ildOperationAwareExec
+utionAction.execute(D
+efaultTaskExecutionGr
+aph.java:303)
+	at org.gradle.execut
+ion.plan.DefaultPlanE
+xecutor$ExecutorWorke
+r.execute(DefaultPlan
+Executor.java:463)
+	at org.gradle.execut
+ion.plan.DefaultPlanE
+xecutor$ExecutorWorke
+r.run(DefaultPlanExec
+utor.java:380)
+	at org.gradle.intern
+al.concurrent.Executo
+rPolicy$CatchAndRecor
+dFailures.onExecute(E
+xecutorPolicy.java:64
+)
+	at org.gradle.intern
+al.concurrent.Abstrac
+tManagedExecutor$1.ru
+n(AbstractManagedExec
+utor.java:47)
+
+
+BUILD FAILED in 1s

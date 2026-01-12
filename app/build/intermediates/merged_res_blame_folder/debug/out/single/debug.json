@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-merged_res-24:\\layout_activity_view_books.xml.flat",
+        "source": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-main-26:\\layout\\activity_view_books.xml"
+    },
+    {
+        "merged": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-merged_res-24:\\layout_activity_add_book.xml.flat",
+        "source": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-main-26:\\layout\\activity_add_book.xml"
+    },
+    {
+        "merged": "com.example.librarysystem.app-merged_res-24:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.example.librarysystem.app-main-26:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.librarysystem.app-merged_res-24:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.librarysystem.app-main-26:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-merged_res-24:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-main-26:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-merged_res-24:\\layout_row_layout.xml.flat",
+        "source": "C:\\Users\\computer genius\\.gradle\\daemon\\8.2\\com.example.librarysystem.app-main-26:\\layout\\row_layout.xml"
+    }
+]

@@ -1,0 +1,27 @@
+com.example.librarysystem.app-jetified-annotation-experimental-1.1.0-0 C:\Users\computer genius\.gradle\caches\transforms-3\02a09ea1c0d73b1f6532a831d15a5973\transformed\jetified-annotation-experimental-1.1.0\res
+com.example.librarysystem.app-jetified-viewpager2-1.0.0-1 C:\Users\computer genius\.gradle\caches\transforms-3\072821b50ecb40b060f299cca45ec3a4\transformed\jetified-viewpager2-1.0.0\res
+com.example.librarysystem.app-transition-1.2.0-2 C:\Users\computer genius\.gradle\caches\transforms-3\10cc75358ac290c781a1cdb7941e233c\transformed\transition-1.2.0\res
+com.example.librarysystem.app-jetified-lifecycle-process-2.4.0-3 C:\Users\computer genius\.gradle\caches\transforms-3\3bc71f067c2111a5776e5c322bc29b3e\transformed\jetified-lifecycle-process-2.4.0\res
+com.example.librarysystem.app-jetified-emoji2-1.0.0-4 C:\Users\computer genius\.gradle\caches\transforms-3\3dce92ed11dd62bb3a8f91f5e479b121\transformed\jetified-emoji2-1.0.0\res
+com.example.librarysystem.app-lifecycle-runtime-2.4.0-5 C:\Users\computer genius\.gradle\caches\transforms-3\6eae7b05bef042f288aa46c3db3c0436\transformed\lifecycle-runtime-2.4.0\res
+com.example.librarysystem.app-jetified-appcompat-resources-1.4.1-6 C:\Users\computer genius\.gradle\caches\transforms-3\78bd8f09f4f99ef41282d75bab9ee616\transformed\jetified-appcompat-resources-1.4.1\res
+com.example.librarysystem.app-material-1.5.0-7 C:\Users\computer genius\.gradle\caches\transforms-3\78e53beb4011150ef2a36815053106db\transformed\material-1.5.0\res
+com.example.librarysystem.app-coordinatorlayout-1.1.0-8 C:\Users\computer genius\.gradle\caches\transforms-3\818a6e343b01405a9e3ebd7bb7efa87b\transformed\coordinatorlayout-1.1.0\res
+com.example.librarysystem.app-fragment-1.3.6-9 C:\Users\computer genius\.gradle\caches\transforms-3\860666df9b247d2650dec544858f0239\transformed\fragment-1.3.6\res
+com.example.librarysystem.app-core-1.7.0-10 C:\Users\computer genius\.gradle\caches\transforms-3\9b56d01e92a7d8476215da2fad6676ec\transformed\core-1.7.0\res
+com.example.librarysystem.app-jetified-startup-runtime-1.0.0-11 C:\Users\computer genius\.gradle\caches\transforms-3\a39a93b29423e937daea7d30d42be068\transformed\jetified-startup-runtime-1.0.0\res
+com.example.librarysystem.app-drawerlayout-1.1.1-12 C:\Users\computer genius\.gradle\caches\transforms-3\a9a1e9049dc3cf2b8cae1a12b7c82e6b\transformed\drawerlayout-1.1.1\res
+com.example.librarysystem.app-cardview-1.0.0-13 C:\Users\computer genius\.gradle\caches\transforms-3\e6bf9f4c504d818a9b50f0308add13a7\transformed\cardview-1.0.0\res
+com.example.librarysystem.app-jetified-savedstate-1.1.0-14 C:\Users\computer genius\.gradle\caches\transforms-3\e79d738f1b85d8dce59be5d7debf0b81\transformed\jetified-savedstate-1.1.0\res
+com.example.librarysystem.app-constraintlayout-2.1.3-15 C:\Users\computer genius\.gradle\caches\transforms-3\e87d6bbac6d23f09fffaf6b78f256c1d\transformed\constraintlayout-2.1.3\res
+com.example.librarysystem.app-appcompat-1.4.1-16 C:\Users\computer genius\.gradle\caches\transforms-3\eb698fbb71ee6b3ee6616c128276cf9e\transformed\appcompat-1.4.1\res
+com.example.librarysystem.app-lifecycle-viewmodel-2.3.1-17 C:\Users\computer genius\.gradle\caches\transforms-3\f48763d0a4c9f5d6e19b52cf11eb255e\transformed\lifecycle-viewmodel-2.3.1\res
+com.example.librarysystem.app-jetified-emoji2-views-helper-1.0.0-18 C:\Users\computer genius\.gradle\caches\transforms-3\f8301ffc887a1b055e5317c019329c2d\transformed\jetified-emoji2-views-helper-1.0.0\res
+com.example.librarysystem.app-recyclerview-1.1.0-19 C:\Users\computer genius\.gradle\caches\transforms-3\f9184e16c1a7505da8bc6a9aaf816836\transformed\recyclerview-1.1.0\res
+com.example.librarysystem.app-pngs-20 D:\kashan\app\build\generated\res\pngs\debug
+com.example.librarysystem.app-resValues-21 D:\kashan\app\build\generated\res\resValues\debug
+com.example.librarysystem.app-packageDebugResources-22 D:\kashan\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.librarysystem.app-packageDebugResources-23 D:\kashan\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.librarysystem.app-merged_res-24 D:\kashan\app\build\intermediates\merged_res\debug
+com.example.librarysystem.app-debug-25 D:\kashan\app\src\debug\res
+com.example.librarysystem.app-main-26 D:\kashan\app\src\main\res
